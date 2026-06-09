@@ -1,0 +1,29 @@
+{
+    "VolleyballAI": {
+        "checkpoints": [
+            {
+                "steps": 3426,
+                "file_path": "results\\ENTRENAMIENTO-23-05-26-ULTIMO1846\\VolleyballAI\\VolleyballAI-3426.onnx",
+                "reward": -7.825408309698105,
+                "creation_time": 1779554910.468461,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-05-26-ULTIMO1846\\VolleyballAI\\VolleyballAI-3426.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3426,
+            "file_path": "results\\ENTRENAMIENTO-23-05-26-ULTIMO1846\\VolleyballAI.onnx",
+            "reward": -7.825408309698105,
+            "creation_time": 1779554910.468461,
+            "auxillary_file_paths": [
+                "results\\ENTRENAMIENTO-23-05-26-ULTIMO1846\\VolleyballAI\\VolleyballAI-3426.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cpu"
+    }
+}

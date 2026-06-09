@@ -1,0 +1,92 @@
+{
+    "VolleyballAI": {
+        "checkpoints": [
+            {
+                "steps": 50179,
+                "file_path": "results\\2605clean\\VolleyballAI\\VolleyballAI-50179.onnx",
+                "reward": -4.413183818413893,
+                "creation_time": 1779784325.2160316,
+                "auxillary_file_paths": [
+                    "results\\2605clean\\VolleyballAI\\VolleyballAI-50179.pt"
+                ]
+            },
+            {
+                "steps": 336669,
+                "file_path": "results\\2605clean\\VolleyballAI\\VolleyballAI-336669.onnx",
+                "reward": -1.6428329263551105,
+                "creation_time": 1779788423.3175952,
+                "auxillary_file_paths": [
+                    "results\\2605clean\\VolleyballAI\\VolleyballAI-336669.pt"
+                ]
+            },
+            {
+                "steps": 353998,
+                "file_path": "results\\2605clean\\VolleyballAI\\VolleyballAI-353998.onnx",
+                "reward": -1.0245768176419585,
+                "creation_time": 1779788762.8660069,
+                "auxillary_file_paths": [
+                    "results\\2605clean\\VolleyballAI\\VolleyballAI-353998.pt"
+                ]
+            },
+            {
+                "steps": 376735,
+                "file_path": "results\\2605clean\\VolleyballAI\\VolleyballAI-376735.onnx",
+                "reward": -1.9962315980519634,
+                "creation_time": 1779789160.0408845,
+                "auxillary_file_paths": [
+                    "results\\2605clean\\VolleyballAI\\VolleyballAI-376735.pt"
+                ]
+            },
+            {
+                "steps": 380130,
+                "file_path": "results\\2605clean\\VolleyballAI\\VolleyballAI-380130.onnx",
+                "reward": -0.0015178841190896088,
+                "creation_time": 1779789273.212787,
+                "auxillary_file_paths": [
+                    "results\\2605clean\\VolleyballAI\\VolleyballAI-380130.pt"
+                ]
+            },
+            {
+                "steps": 673572,
+                "file_path": "results\\2605clean\\VolleyballAI\\VolleyballAI-673572.onnx",
+                "reward": 1.7858909643099123,
+                "creation_time": 1779791906.3750145,
+                "auxillary_file_paths": [
+                    "results\\2605clean\\VolleyballAI\\VolleyballAI-673572.pt"
+                ]
+            },
+            {
+                "steps": 999968,
+                "file_path": "results\\2605clean\\VolleyballAI\\VolleyballAI-999968.onnx",
+                "reward": 2.660697115300693,
+                "creation_time": 1779794870.2757022,
+                "auxillary_file_paths": [
+                    "results\\2605clean\\VolleyballAI\\VolleyballAI-999968.pt"
+                ]
+            },
+            {
+                "steps": 1044135,
+                "file_path": "results\\2605clean\\VolleyballAI\\VolleyballAI-1044135.onnx",
+                "reward": 1.0001492043258622,
+                "creation_time": 1779795285.8460047,
+                "auxillary_file_paths": [
+                    "results\\2605clean\\VolleyballAI\\VolleyballAI-1044135.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1044135,
+            "file_path": "results\\2605clean\\VolleyballAI.onnx",
+            "reward": 1.0001492043258622,
+            "creation_time": 1779795285.8460047,
+            "auxillary_file_paths": [
+                "results\\2605clean\\VolleyballAI\\VolleyballAI-1044135.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cpu"
+    }
+}

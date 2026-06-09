@@ -1,0 +1,110 @@
+{
+    "VolleyballAI": {
+        "checkpoints": [
+            {
+                "steps": 5999981,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-5999981.onnx",
+                "reward": 0.13333333004266024,
+                "creation_time": 1779710311.752402,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-5999981.pt"
+                ]
+            },
+            {
+                "steps": 6067181,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6067181.onnx",
+                "reward": null,
+                "creation_time": 1779710763.8974814,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6067181.pt"
+                ]
+            },
+            {
+                "steps": 6226182,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6226182.onnx",
+                "reward": 0.17583332844078542,
+                "creation_time": 1779714777.0873795,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6226182.pt"
+                ]
+            },
+            {
+                "steps": 6244299,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6244299.onnx",
+                "reward": 0.16451612763827847,
+                "creation_time": 1779715377.5291252,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6244299.pt"
+                ]
+            },
+            {
+                "steps": 6247578,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6247578.onnx",
+                "reward": 0.05000000074505806,
+                "creation_time": 1779715471.3410478,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6247578.pt"
+                ]
+            },
+            {
+                "steps": 6258135,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6258135.onnx",
+                "reward": 0.20833332940108246,
+                "creation_time": 1779715622.9121408,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6258135.pt"
+                ]
+            },
+            {
+                "steps": 6999989,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6999989.onnx",
+                "reward": 0.06000000089406967,
+                "creation_time": 1779722009.0945659,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-6999989.pt"
+                ]
+            },
+            {
+                "steps": 7398173,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-7398173.onnx",
+                "reward": 0.23679244637770472,
+                "creation_time": 1779726243.0376601,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-7398173.pt"
+                ]
+            },
+            {
+                "steps": 7603341,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-7603341.onnx",
+                "reward": null,
+                "creation_time": 1779729277.9155917,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-7603341.pt"
+                ]
+            },
+            {
+                "steps": 7658931,
+                "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-7658931.onnx",
+                "reward": 0.0761714383030873,
+                "creation_time": 1779729966.413178,
+                "auxillary_file_paths": [
+                    "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-7658931.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 7658931,
+            "file_path": "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI.onnx",
+            "reward": 0.0761714383030873,
+            "creation_time": 1779729966.413178,
+            "auxillary_file_paths": [
+                "results\\ENTRENAMIENTO-23-06-26v2\\VolleyballAI\\VolleyballAI-7658931.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cpu"
+    }
+}

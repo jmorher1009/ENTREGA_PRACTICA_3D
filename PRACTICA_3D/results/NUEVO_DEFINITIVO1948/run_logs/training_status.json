@@ -1,0 +1,29 @@
+{
+    "VolleyballAI": {
+        "checkpoints": [
+            {
+                "steps": 20957,
+                "file_path": "results\\NUEVO_DEFINITIVO1948\\VolleyballAI\\VolleyballAI-20957.onnx",
+                "reward": 3.2045100331306458,
+                "creation_time": 1779558577.06155,
+                "auxillary_file_paths": [
+                    "results\\NUEVO_DEFINITIVO1948\\VolleyballAI\\VolleyballAI-20957.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 20957,
+            "file_path": "results\\NUEVO_DEFINITIVO1948\\VolleyballAI.onnx",
+            "reward": 3.2045100331306458,
+            "creation_time": 1779558577.06155,
+            "auxillary_file_paths": [
+                "results\\NUEVO_DEFINITIVO1948\\VolleyballAI\\VolleyballAI-20957.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cpu"
+    }
+}

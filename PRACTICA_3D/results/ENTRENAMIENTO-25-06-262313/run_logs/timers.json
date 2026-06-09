@@ -1,0 +1,49 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1779776852",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\Alejandro\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\mlagents-learn config/volleyball.yaml --run-id=ENTRENAMIENTO-25-06-262313 --time-scale=20 --resume",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1779776878"
+    },
+    "total": 25.178815699997358,
+    "count": 1,
+    "self": 0.01870080002117902,
+    "children": {
+        "run_training.setup": {
+            "total": 0.12185160000808537,
+            "count": 1,
+            "self": 0.12185160000808537
+        },
+        "TrainerController.start_learning": {
+            "total": 25.038263299968094,
+            "count": 1,
+            "self": 0.00018609990365803242,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 24.503117299987935,
+                    "count": 1,
+                    "self": 24.503117299987935
+                },
+                "TrainerController._save_models": {
+                    "total": 0.5349599000765011,
+                    "count": 1,
+                    "self": 0.03488950012251735,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.5000703999539837,
+                            "count": 1,
+                            "self": 0.5000703999539837
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
